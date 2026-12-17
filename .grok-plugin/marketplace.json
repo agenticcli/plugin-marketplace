@@ -505,6 +505,24 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "shipguard",
+      "description": "Skill that has your coding agent scan AI-written code with ShipGuard by AgenticCLI before it pushes. A real leaked key stops the push; open routes and unsigned payment webhooks are listed as warnings. Open source, runs on your machine.",
+      "category": "security",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/agenticcli/shipguard.git",
+        "sha": "75ad9a67896ef6737bb414ee9ca2aca0ec0dbff0",
+        "path": "plugins/shipguard-cursor"
+      },
+      "homepage": "https://github.com/agenticcli/shipguard",
+      "keywords": ["shipguard", "agenticcli", "shipguard scan"],
+      "domains": ["agenticcli.dev"],
+      "author": {
+        "name": "AgenticCLI",
+        "url": "https://agenticcli.dev"
+      }
     }
   ]
 }
